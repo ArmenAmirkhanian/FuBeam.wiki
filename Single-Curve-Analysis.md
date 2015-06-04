@@ -16,4 +16,13 @@ This is the width of the beam in inches.
 This is the modulus of elasticity of the concrete in psi.
 
 ## Beam Unit Weight
-This is the unit weight of the beam (concrete) in lbs/ft3. The analysis converts this value to lbs per unit volume of analysis automatically.
+This is the unit weight of the beam (concrete) in lbs/ft3. The program converts this value to lbs per unit volume of analysis automatically.
+
+## Coefficient of Thermal Expansion
+This is the coefficient of thermal expansion for the material. The program adds in the exponential 1E-5 to the input so typing in "1" yields 0.00001 in the program.
+
+## Subgrade Stiffness
+This is the k-value for the subgrade in units of pci.
+
+## Points For Plot and File Name
+The program will calculate the deflection for half the beam assuming symmetry. The number of points chosen will be the number of deflection points calculated for the half beam. The program does not automatically add a file extension to the input so one must be included if it is needed for post-processing.
